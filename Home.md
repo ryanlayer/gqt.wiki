@@ -1,3 +1,3 @@
 Welcome to the gqt wiki!
 
-<convert>
+[convert bcf]
